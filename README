@@ -1,0 +1,3 @@
+Simple PoC with replace local stack with Neon registers. This example contain C and ASM implementation of the same function. This function is main SHA512 hash function internals with calculate next part of data and accumulate it into structures.
+
+On my aarch64 SoC with CPU Cortex-A55 I got about 70% speed with ASM execution faster then C code.
